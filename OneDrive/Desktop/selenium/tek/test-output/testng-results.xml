@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-05T11:49:13 IST" name="Default suite" finished-at="2026-12-05T11:49:57 IST" duration-ms="43793">
+    <groups>
+    </groups>
+    <test started-at="2026-12-05T11:49:13 IST" name="Default test" finished-at="2026-12-05T11:49:57 IST" duration-ms="43793">
+      <class name="com.comcast.crm.contacttest.CreateContactWithSupportDateTest">
+        <test-method is-config="true" signature="confiBS()[pri:0, instance:com.comcast.crm.contacttest.CreateContactWithSupportDateTest@4e08711f]" started-at="2026-12-05T11:49:13 IST" name="confiBS" finished-at="2026-12-05T11:49:13 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confiBS -->
+        <test-method is-config="true" signature="configBC()[pri:0, instance:com.comcast.crm.contacttest.CreateContactWithSupportDateTest@4e08711f]" started-at="2026-12-05T11:49:13 IST" name="configBC" finished-at="2026-12-05T11:49:26 IST" duration-ms="13398" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBm()[pri:0, instance:com.comcast.crm.contacttest.CreateContactWithSupportDateTest@4e08711f]" started-at="2026-12-05T11:49:26 IST" name="configBm" finished-at="2026-12-05T11:49:35 IST" duration-ms="8084" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBm -->
+        <test-method signature="supportDate()[pri:0, instance:com.comcast.crm.contacttest.CreateContactWithSupportDateTest@4e08711f]" started-at="2026-12-05T11:49:35 IST" name="supportDate" finished-at="2026-12-05T11:49:55 IST" duration-ms="20091" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- supportDate -->
+        <test-method is-config="true" signature="confiBM()[pri:0, instance:com.comcast.crm.contacttest.CreateContactWithSupportDateTest@4e08711f]" started-at="2026-12-05T11:49:55 IST" name="confiBM" finished-at="2026-12-05T11:49:56 IST" duration-ms="1820" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confiBM -->
+        <test-method is-config="true" signature="confiAM()[pri:0, instance:com.comcast.crm.contacttest.CreateContactWithSupportDateTest@4e08711f]" started-at="2026-12-05T11:49:56 IST" name="confiAM" finished-at="2026-12-05T11:49:57 IST" duration-ms="330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confiAM -->
+        <test-method is-config="true" signature="confiAS()[pri:0, instance:com.comcast.crm.contacttest.CreateContactWithSupportDateTest@4e08711f]" started-at="2026-12-05T11:49:57 IST" name="confiAS" finished-at="2026-12-05T11:49:57 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confiAS -->
+      </class> <!-- com.comcast.crm.contacttest.CreateContactWithSupportDateTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
